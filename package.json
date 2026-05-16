@@ -1,0 +1,42 @@
+{
+  "name": "readme-auto-generator",
+  "displayName": "Readme auto-generator",
+  "description": "Automatically generates a professional README.md using Google Gemini AI.",
+  "version": "1.0.2",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "readme",
+    "generator",
+    "gemini",
+    "ai"
+  ],
+  "files": [
+    "dist",
+    "package.json",
+    "README.md"
+  ],
+  "type": "module",
+  "bin": {
+    "readme-gen": "dist/cli.js"
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "prepublishOnly": "npm run compile"
+  },
+  "dependencies": {
+    "@google/genai": "^2.3.0",
+    "commander": "^12.1.0",
+    "ignore": "^5.3.1",
+    "ora": "^8.0.1",
+    "readme-auto-generator": "^1.0.1",
+    "update-notifier": "^7.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "18.x",
+    "@types/update-notifier": "^6.0.8",
+    "typescript": "^5.1.3"
+  }
+}
