@@ -7,6 +7,7 @@ export interface ProjectData {
     dependencies: string[];
     scripts: string[];
     frameworks: string[];
+    repoUrl?: string;
 }
 
 export class Parser {
@@ -28,6 +29,10 @@ export class Parser {
                 const pkg = JSON.parse(fs.readFileSync(packageJsonPath, 'utf8'));
                 data.name = pkg.name || data.name;
                 data.description = pkg.description || '';
+                
+                if (pkg.repository) {
+                    data.repoUrl = typeof pkg.repository === 'string' ? pkg.repository : pkg.repository.url;
+                }
                 
                 if (pkg.dependencies) {
                     data.dependencies.push(...Object.keys(pkg.dependencies));

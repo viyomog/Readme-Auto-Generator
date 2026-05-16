@@ -2,7 +2,7 @@
   "name": "readme-auto-generator",
   "displayName": "Readme auto-generator",
   "description": "Automatically generates a professional README.md using Google Gemini AI.",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "author": "Your Name",
   "license": "MIT",
   "keywords": [
@@ -30,11 +30,13 @@
     "@google/genai": "^2.3.0",
     "commander": "^12.1.0",
     "ignore": "^5.3.1",
+    "inquirer": "^13.4.3",
     "ora": "^8.0.1",
     "readme-auto-generator": "^1.0.1",
     "update-notifier": "^7.3.1"
   },
   "devDependencies": {
+    "@types/inquirer": "^9.0.9",
     "@types/node": "18.x",
     "@types/update-notifier": "^6.0.8",
     "typescript": "^5.1.3"
