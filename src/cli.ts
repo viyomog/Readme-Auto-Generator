@@ -25,7 +25,7 @@ const program = new Command();
 program
     .name('readme-gen')
     .description('Automatically generates a professional README.md using Google Gemini AI.')
-    .version('1.0.0');
+    .version(pkg.version, '-v, --version', 'Output the current version');
 
 program
     .option('-k, --set-key <key>', 'Set your Gemini API key')
